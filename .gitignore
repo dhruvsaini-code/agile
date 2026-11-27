@@ -1,0 +1,9 @@
+# .gitignore for CSET-455 Agile Software Development Repository
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.py
+.DS_Store
+.env
+*.tmp
