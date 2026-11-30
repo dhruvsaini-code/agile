@@ -18,6 +18,22 @@ This repository contains official laboratory reports, submission documents (`.pd
 
 ---
 
+## Term Course Project: Campus Lost & Found Management System (CLFM)
+
+**Project Title:** Campus Lost & Found Management System  
+**Keys / Board IDs:** Jira Key `CLF` / `CLFM` • Scrum Board `109` • Kanban Board `110` • Dashboard `10001`  
+**Scope:** 4 Sprints, 5 Epics, 15 User Stories, 49 Story Points Delivered (100% Acceptance Rate)
+
+| Project Deliverable | Format | Direct Repository Link | Description |
+| :--- | :---: | :--- | :--- |
+| **Final Presentation (PPT)** | `.pptx` | [Campus_Lost_Found_Agile_Final_Presentation.pptx](Campus_Lost_Found_Agile_Final_Presentation.pptx) | **12 widescreen (16:9) slides** covering executive summary, dual-board architecture, CFD/velocity charts, automation, custom workflows, security tests, and viva guide. |
+| **Phase 2 Comprehensive Report** | `.pdf` | [Project_Phase_2_Submission_Dhruv_Saini.pdf](Project_Phase_2_Submission_Dhruv_Saini.pdf) | **39-page master report** adhering strictly to Bennett University SCSET evaluation guidelines (Product Backlog, Sprints 1–4, Labs 1–8 coverage, Jira evidence). |
+| **Phase 2 Editable Report** | `.docx` | [Project_Phase_2_Submission_Dhruv_Saini.docx](Project_Phase_2_Submission_Dhruv_Saini.docx) | Full editable Microsoft Word report with all embedded high-resolution Jira screenshots and tables. |
+| **Phase 1 Inception Report** | `.pdf` | [Project_Phase_1_Submission_Dhruv_Saini.pdf](Project_Phase_1_Submission_Dhruv_Saini.pdf) | **8-page Phase 1 report** covering Problem Identification, Research Gap, Client Discovery, and User Personas. |
+| **Phase 2 Evaluation Form** | `.docx` | [Agile_Phase2_Evaluation_Report_Dhruv_Saini.docx](Agile_Phase2_Evaluation_Report_Dhruv_Saini.docx) | Formal academic evaluation report sheet with student declaration and lab-by-lab verification checklist. |
+
+---
+
 ## Lab Assignments Index
 
 | Lab No. | Topic / Experiment Name | Key Deliverables & Reports | Status |
