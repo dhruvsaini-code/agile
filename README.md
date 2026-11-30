@@ -26,7 +26,7 @@ This repository contains official laboratory reports, submission documents (`.pd
 | **04** | Kanban Board Configuration, WIP Limits & Workflow Transitions | [Lab 4 Report](Lab_4_Report.md) • [PDF](Lab_4_Submission_DhruvSaini.pdf) • [DOCX](Lab_4_Submission_DhruvSaini.docx) • [ZIP](Lab4_Jira_Kanban_Submission.zip) | Completed |
 | **06** | Scrum Sprint Planning, Backlog Estimation & Story Point Velocity | [Lab 6 Report](Lab_6_Report.md) • [PDF](Lab_6_Submission_DhruvSaini.pdf) • [DOCX](Lab_6_Submission_DhruvSaini.docx) • [ZIP](Lab6_Jira_Sprint_Planning_Submission.zip) | Completed |
 | **09** | JQL Custom Filters, Filter Governance & Board Quick Filters | [Lab 9 Report](Lab_9_Report.md) • [PDF](Lab_9_Submission_DhruvSaini.pdf) • [DOCX](Lab_9_Submission_DhruvSaini.docx) • [PPTX](Lab_9_Submission_DhruvSaini.pptx) • [ZIP](Lab9_Jira_Submission.zip) | Completed |
-| **10** | Jira Issue Types, Sub-tasks Decomposition & Bi-directional Issue Linking | [Lab 10 Report](Lab_10_Report.md) • [PDF](Lab_10_Submission_DhruvSaini.pdf) • [DOCX](Lab_10_Submission_DhruvSaini.docx) • [ZIP](Lab10_Jira_Submission.zip) | Completed |
+| **10** | Jira Issue Types, Sub-tasks Decomposition & Bi-directional Issue Linking | [Lab 10 Report](Lab_10_Report.md) • [PDF](Lab_10_Submission_DhruvSaini.pdf) • [DOCX](Lab_10_Submission_DhruvSaini.docx) • [PPTX](Lab_10_Submission_DhruvSaini.pptx) • [ZIP](Lab10_Jira_Submission.zip) | Completed |
 
 ---
 
